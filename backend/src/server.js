@@ -3,11 +3,12 @@ import app from "./app.js";
 import pool from "./config/db.js";
 
 const PORT = process.env.PORT || 5000;
+const HOST = "0.0.0.0";
 
 async function startServer() {
-  app.listen(PORT, () => {
-    console.log(`🚀 Server Running on http://localhost:${PORT}`);
-  }); 
+  app.listen(PORT, HOST, () => {
+    console.log(`🚀 Server Running on port ${PORT}`);
+  });
 
   try {
     const connection = await pool.getConnection();
