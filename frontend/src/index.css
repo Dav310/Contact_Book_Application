@@ -1,0 +1,28 @@
+/* Global resets */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  background-color: #f8fafc;
+}
+
+
+
+/* Card hover states and layouts styling */
+.card {
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+  border-radius: 12px;
+}
+
+.card:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #a5b4fc;
+  box-shadow: 0 0 0 0.25rem rgba(99, 102, 241, 0.25);
+}
