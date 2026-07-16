@@ -1,6 +1,7 @@
 import "dotenv/config";
 import app from "./app.js";
 import pool from "./config/db.js";
+import initDb from "./config/initDb.js";
 
 const PORT = process.env.PORT || 5000;
 const HOST = "0.0.0.0";
@@ -17,6 +18,10 @@ async function startServer() {
   } catch (error) {
     console.error("⚠️ Database Connection Failed:", error.message);
   }
+
+  app.listen(PORT, () => {
+    console.log(`🚀 Server Running on http://localhost:${PORT}`);
+  });
 }
 
 startServer();
