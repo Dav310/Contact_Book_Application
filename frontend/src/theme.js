@@ -4,27 +4,27 @@ const theme = createTheme({
   palette: {
     mode: 'light',
     primary: {
-      main: '#4f46e5', // Indigo-600
+      main: '#4f46e5', 
       light: '#818cf8',
       dark: '#3730a3',
       contrastText: '#ffffff',
     },
     secondary: {
-      main: '#06b6d4', // Cyan-500
+      main: '#06b6d4', 
       light: '#67e8f9',
       dark: '#0891b2',
       contrastText: '#ffffff',
     },
     background: {
-      default: '#f8fafc', // Slate-50
+      default: '#f8fafc',
       paper: '#ffffff',
     },
     text: {
-      primary: '#0f172a', // Slate-900
-      secondary: '#475569', // Slate-600
+      primary: '#0f172a', 
+      secondary: '#475569',
       disabled: '#94a3b8',
     },
-    divider: '#e2e8f0', // Slate-200
+    divider: '#e2e8f0', 
   },
   typography: {
     fontFamily: [
