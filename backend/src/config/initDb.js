@@ -46,7 +46,7 @@ async function initDb() {
     console.log('✅ Database initialization complete.');
   } catch (error) {
     console.error('❌ Database initialization failed:', error);
-    process.exit(1);
+    throw error;
   } finally {
     if (connection) {
       await connection.end();
@@ -54,4 +54,4 @@ async function initDb() {
   }
 }
 
-initDb();
+export default initDb;
